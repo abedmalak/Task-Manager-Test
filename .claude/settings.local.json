@@ -7,7 +7,12 @@
       "Bash(.venv/Scripts/python.exe:*)",
       "Bash(.venv/Scripts/pip.exe install:*)",
       "Bash(timeout:*)",
-      "Bash(dir:*)"
+      "Bash(dir:*)",
+      "Bash(git init:*)",
+      "Bash(git add:*)",
+      "Bash(git rm:*)",
+      "Bash(git commit -m \"$(cat <<''EOF''\nAdd comprehensive V&V documentation and submission guides\n\nAdded 8 detailed guides to help complete and submit the V&V project:\n\nDocumentation Added:\n- START_HERE.md: Navigation guide for all project files\n- QUICK_REFERENCE.md: One-page cheat sheet with commands and file list\n- SUBMISSION_GUIDE.md: 13-section detailed submission instructions\n  * How to capture screenshots (coverage, pytest output, UI)\n  * How to complete REPORT.md (fill in names, dates, insert screenshots)\n  * How to create presentation slides (3 methods)\n  * How to export to PDF (Pandoc, VS Code, Google Docs)\n  * How to organize deliverables\n  * How to create ZIP and submit via Teams\n- FINAL_SUMMARY.md: Executive summary of project status\n- PROJECT_STRUCTURE.md: Complete file tree and organization\n- Updated .gitignore: Proper Python/testing exclusions\n\nKey Features:\n- Step-by-step screenshot capture instructions\n- Multiple export methods for PDF generation\n- Complete submission workflow\n- Time estimates for each task (4-5 hours remaining)\n- Troubleshooting guide\n- File organization checklist\n- Grading alignment checklist\n\nStatus:\n- All V&V tests complete (4 passed, 1 expected failure - INC-001)\n- 67% code coverage achieved\n- All artifacts generated\n- Documentation templates ready for completion\n\nReady for: Screenshot capture, report completion, and submission\nEOF\n)\")",
+      "Read(//c/Users/User/OneDrive/Downloads/Uni/Project - Software Validation/**)"
     ],
     "deny": [],
     "ask": []
